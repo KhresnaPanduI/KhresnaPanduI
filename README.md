@@ -23,5 +23,5 @@ AI Engineer with 4+ years of experience building production-ready intelligent sy
 ## Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khresna-pandu)
-[![Website](https://img.shields.io/badge/Website-1a1a1a?style=flat&logo=safari&logoColor=white)](https://khresnap.dev)
+[![Website](https://img.shields.io/badge/Website-1a1a1a?style=flat&logo=safari&logoColor=white)](https://khresnapandu.com)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:khresna.pandu10@gmail.com)
